@@ -1,0 +1,1 @@
+Campos para introducir nombre, correo, contraseña que lanza un mensaje de error si uno de los campos está vacío en JavaFX.
